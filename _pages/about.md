@@ -65,6 +65,17 @@ redirect_from:
   <tbody>
     <tr>
       <td width="306">
+        <a href="https://www.hesaitech.com/"><b>Hesai Technology (禾赛科技)</b></a>
+        <p>Kosmo Lab</p>
+      </td>
+      <td>
+        <p><b>Algorithm Intern</b></p>
+        <p>Oct. 2026 – Present</p>
+        <p>Contribute to real-to-sim pipelines for embodied AI, including egocentric video processing, 3D reconstruction, and simulation asset generation.</p>
+      </td>
+    </tr>
+    <tr>
+      <td width="306">
         <a href="https://www.kinetixai.tech/zh" target="_blank" rel="noreferrer">
           <img src="/assets/images/kinetix-ai-logo.svg" width="220" alt="Kinetix AI 超维动力" style="display:block; max-width:100%; height:auto; padding:14px; margin-bottom:12px; background:#222b3a; border-radius:4px; box-sizing:border-box;" />
         </a>

@@ -28,6 +28,13 @@
   },
   "work": [
     {
+      "company": "Hesai Technology · Kosmo Lab",
+      "position": "Algorithm Intern",
+      "startDate": "Oct. 2026",
+      "endDate": "Present",
+      "summary": "Contribute to real-to-sim pipelines for embodied AI, including egocentric video processing, 3D reconstruction, and simulation asset generation."
+    },
+    {
       "company": "深圳超维动力科技有限公司",
       "position": "Algorithm Intern",
       "summary": "Contributed to embodied AI foundation model design and training-data development.",

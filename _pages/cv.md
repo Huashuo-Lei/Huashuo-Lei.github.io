@@ -16,6 +16,8 @@ Education
 Research and work experience
 ======
 
+* **Algorithm Intern**, Hesai Technology, Kosmo Lab, Oct. 2026 – Present
+  * Contribute to real-to-sim pipelines for embodied AI, including egocentric video processing, 3D reconstruction, and simulation asset generation.
 * **Algorithm Intern**, 深圳超维动力科技有限公司
   * Contributed to embodied AI foundation model design and training-data development, including harmonizing action spaces and velocity representations across multiple data sources.
   * Expanded background-texture diversity in training data to improve generalization in visually complex environments.
